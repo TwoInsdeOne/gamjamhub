@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - BoxTrigger
+  - gancho
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Gancho
+  - Enfeite
+  - Wall
+  - Box
+  - Player
+  - Grabber
+  - GrabArea
+  - EnfeiteLivre
+  - wall2
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2438281705
+    locked: 0
+  - name: BackgroundBox
+    uniqueID: 1804741229
+    locked: 0
+  - name: Box
+    uniqueID: 4294171861
+    locked: 0
+  - name: Ganchos
+    uniqueID: 323515599
+    locked: 0
+  - name: Enfeites
+    uniqueID: 3587611443
+    locked: 0
+  - name: Player
+    uniqueID: 4066952863
+    locked: 0
+  - name: VFX
+    uniqueID: 708937791
+    locked: 0
+  - name: UI
+    uniqueID: 539000117
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
